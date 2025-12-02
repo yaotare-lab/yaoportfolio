@@ -1,0 +1,503 @@
+/* --- VARIABLES GLOBALES ET BASE --- */
+:root {
+    --primary-color: #5d5dff; 
+    --secondary-color: #333;
+    --background-light: #b2b2d4; 
+    --text-dark: #1f1f1f;
+    --text-light: #fff;
+    --font-family: 'Roboto', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--background-light);
+}
+
+.lucky-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.lucky-section {
+    padding: 60px 0;
+}
+
+h1, h2, h3 {
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 2.5em;
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 40px;
+}
+
+.lucky-section-subtitle {
+    text-align: center;
+    margin-bottom: 50px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* --- BOUTONS --- */
+.lucky-btn {
+    display: inline-block;
+    padding: 10px 25px;
+    margin-right: 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background-color 0.3s;
+}
+
+.lucky-btn-primary {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    border: 2px solid var(--primary-color);
+}
+
+.lucky-btn-primary:hover {
+    background-color: #4a4aee;
+}
+
+.lucky-btn-secondary {
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+}
+
+.lucky-btn-secondary:hover {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+}
+
+.lucky-btn-cta {
+    background-color: var(--secondary-color);
+    color: var(--text-light);
+    border: 2px solid var(--secondary-color);
+}
+
+/* --- EN-TÊTE ET NAVIGATION --- */
+.lucky-header {
+    background-color: var(--text-light);
+    padding: 15px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.lucky-nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.lucky-logo {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-dark);
+    padding: 10px 15px;
+    display: block;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+/* --- SECTION HÉRO --- */
+.lucky-hero-section {
+    padding: 100px 0;
+    background-color: var(--background-light); /* Fond simulant le mauve léger */
+}
+
+.lucky-hero-section .lucky-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.lucky-hero-content {
+    max-width: 50%;
+}
+
+.lucky-hero-content .lucky-title-pre {
+    color: var(--secondary-color);
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.lucky-hero-content h1 {
+    font-size: 3.5em;
+    line-height: 1.1;
+    color: var(--text-dark);
+}
+
+.lucky-hero-content .lucky-tagline {
+    font-size: 1.1em;
+    margin: 20px 0 40px 0;
+    color: #555;
+}
+
+.lucky-hero-image {
+    max-width: 45%;
+    text-align: center;
+}
+
+.lucky-hero-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px; /* Ajoutez un style pour l'image si vous le souhaitez */
+}
+
+.lucky-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* --- SECTION À PROPOS --- */
+.lucky-about-section {
+    background-color: var(--text-light);
+    text-align: center;
+}
+
+.lucky-about-content {
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    font-size: 1.1em;
+}
+
+.lucky-stats-grid {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 0;
+}
+
+.lucky-stat h3 {
+    font-size: 2.5em;
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+.lucky-stat p {
+    font-size: 1.1em;
+    color: #666;
+}
+
+/* --- SECTION SERVICES --- */
+.lucky-services-section {
+    background-color: var(--background-light);
+}
+
+.lucky-services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.lucky-service-card {
+    background-color: var(--text-light);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+
+.lucky-service-card:hover {
+    transform: translateY(-5px);
+}
+
+.lucky-service-card i {
+    font-size: 2.5em;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.lucky-service-card h3 {
+    font-size: 1.5em;
+}
+
+/* --- SECTION RÉALISATIONS --- */
+.lucky-realisations-section {
+    background-color: var(--text-light);
+}
+
+.lucky-realisations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.lucky-projet-card {
+    background-color: var(--background-light);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.lucky-projet-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.lucky-projet-card h4 {
+    padding: 15px 15px 5px 15px;
+    margin: 0;
+    color: var(--secondary-color);
+}
+
+.lucky-projet-card p {
+    padding: 0 15px 15px 15px;
+    color: #666;
+    font-size: 0.9em;
+}
+
+/* --- SECTION COMPÉTENCES --- */
+.lucky-competences-section {
+    background-color: var(--background-light);
+}
+
+.lucky-skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 50px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.lucky-skill-item p {
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.lucky-progress-container {
+    background-color: #ddd;
+    border-radius: 5px;
+    height: 10px;
+    overflow: hidden;
+}
+
+.lucky-progress-bar {
+    height: 100%;
+    background-color: var(--primary-color);
+    position: relative;
+    transition: width 1.5s ease-out;
+}
+
+/* Pour afficher le pourcentage directement sur la barre */
+.lucky-progress-bar::after {
+    content: attr(data-level);
+    position: absolute;
+    right: 10px;
+    top: -25px;
+    color: var(--text-dark);
+    font-size: 0.9em;
+}
+
+/* --- SECTION TÉMOIGNAGES --- */
+.lucky-temoignages-section {
+    background-color: var(--text-light);
+    text-align: center;
+}
+
+.lucky-testimonial-card {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: var(--background-light);
+    border-radius: 10px;
+    position: relative;
+}
+
+.lucky-quote {
+    font-size: 1.2em;
+    font-style: italic;
+    color: var(--secondary-color);
+    margin-bottom: 20px;
+}
+
+.lucky-citation {
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* --- SECTION CONTACT --- */
+.lucky-contact-section {
+    background-color: var(--secondary-color);
+    color: var(--text-light);
+}
+
+.lucky-contact-section h2 {
+    color: var(--text-light);
+}
+
+.lucky-contact-section .lucky-section-subtitle {
+    color: #ccc;
+}
+
+.lucky-contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+}
+
+.lucky-contact-info p {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+.lucky-contact-info i {
+    color: var(--primary-color);
+    margin-right: 10px;
+}
+
+.lucky-social-links a {
+    color: var(--text-light);
+    font-size: 1.5em;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.lucky-social-links a:hover {
+    color: var(--primary-color);
+}
+
+.lucky-contact-form input,
+.lucky-contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+    font-family: var(--font-family);
+    resize: none;
+}
+
+.lucky-contact-form button {
+    width: 100%;
+}
+
+/* --- PIED DE PAGE --- */
+.lucky-footer {
+    background-color: #111;
+    color: #aaa;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.lucky-footer .lucky-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.lucky-footer-nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.lucky-footer-nav .lucky-logo {
+    color: var(--primary-color);
+}
+
+.lucky-footer-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.lucky-footer-nav ul li a {
+    color: #aaa;
+    text-decoration: none;
+}
+
+.lucky-footer-social {
+    margin-bottom: 20px;
+}
+
+.lucky-footer-social .lucky-social-links a {
+    color: #aaa;
+}
+
+.lucky-copyright {
+    font-size: 0.9em;
+}
+
+/* --- MEDIA QUERIES (Responsive Design) --- */
+@media (max-width: 900px) {
+    .lucky-hero-section .lucky-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .lucky-hero-content, .lucky-hero-image {
+        max-width: 100%;
+    }
+    .lucky-hero-image {
+        order: -1;
+    }
+    .lucky-nav-bar {
+        flex-direction: column;
+        gap: 10px;
+    }
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .lucky-contact-grid, .lucky-skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2.5em;
+    }
+    h2 {
+        font-size: 2em;
+    }
+    .lucky-hero-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .lucky-btn {
+        width: 100%;
+        margin-right: 0;
+    }
+    .lucky-stats-grid {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .lucky-footer-nav {
+        flex-direction: column;
+    }
+}
